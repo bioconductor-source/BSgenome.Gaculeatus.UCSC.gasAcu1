@@ -1,0 +1,8 @@
+{
+  "filename": "BSgenome.Gaculeatus.UCSC.gasAcu1_1.4.0.tar.gz",
+  "maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
+  "package": "BSgenome.Gaculeatus.UCSC.gasAcu1",
+  "source_ver": "src/contrib/BSgenome.Gaculeatus.UCSC.gasAcu1_1.4.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/BSgenome.Gaculeatus.UCSC.gasAcu1_1.4.0.tar.gz",
+  "version": "1.4.0"
+}
